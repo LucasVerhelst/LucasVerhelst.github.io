@@ -27,7 +27,7 @@ _merge = "none"
   # use [params.contact.email] instead.
   #email = "john.doe@example.com"
   description = "Landing Page"
-  bio = "Knowledge graphs, home automation, news nerd  \nCo-owner BIM-Connected / Wistor"
+  bio = "Building data-centric organisations with open standards \n Information management specialist (Freelance)"
   avatar = "portretLucasVerhelst.webp"
   favicon = "favicon.ico"
   error404 = "There is no such page."
